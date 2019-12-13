@@ -15,8 +15,11 @@ Always include a message with your commit. The message should be a short descrip
 2. Use any of the following keywords "Finishes", "Fixes", or "Delivers" to change the state of the story as <type>
 
 ## Keywords as ```<type```
+
 "Finishes" for commits related to a particular trello card, 
+
 "Fixes" for bugs,
+
 "Delivers" to deliver a finished Feature for review".
 
 Example:
